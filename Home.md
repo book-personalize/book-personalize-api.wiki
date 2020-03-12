@@ -1,7 +1,7 @@
 Welcome to the book-personalize-api wiki!
 
 
-### 신규 책 등록시 필요한 책 정보 검색 API
+### 책 등록시 필요한 책 정보 검색 API
 #### GET /book/search?query=
 
 _input_
