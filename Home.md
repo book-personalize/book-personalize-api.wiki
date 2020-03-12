@@ -10,4 +10,4 @@ _input_
 | --------- | ------- | -------- | ------------------------------------------- |
 | start     | Integer |          | 리스트의 offset 입니다. `default: 1`            |
 | count     | Integer |          | 응답받을 아이템의 갯수입니다. `default: 10`         |
-| qeury     | String  |          | 책 제목                                       |
+| qeury     | String  |  `true`  | 책 제목                                       |
